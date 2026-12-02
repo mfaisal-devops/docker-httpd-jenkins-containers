@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE                    COMMAND                  CREATED          STATUS          PORTS                                                    NAMES
+584c236aecba   jenkins/jenkins:latest   "/usr/bin/tini -- /u…"   9 minutes ago    Up 9 minutes    50000/tcp, 0.0.0.0:1236->8080/tcp, [::]:1236->8080/tcp   jenkins_con_1
+5387e8f2e1b3   httpd:latest             "httpd-foreground"       22 minutes ago   Up 22 minutes   0.0.0.0:1235->80/tcp, [::]:1235->80/tcp                  httpd_con_2
+2d01be695f3b   httpd:latest             "httpd-foreground"       26 minutes ago   Up 26 minutes   0.0.0.0:1234->80/tcp, [::]:1234->80/tcp                  httpd_con_1
